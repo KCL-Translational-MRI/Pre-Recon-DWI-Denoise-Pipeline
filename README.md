@@ -50,6 +50,21 @@ pip install numpy scipy
 pip install git+https://github.com/pehses/twixtools.git
 ```
 
+## Example data
+
+A raw phantom scan (Siemens TWIX, 467 MB) for trying the pipeline is attached to the
+[v1.1 release](https://github.com/KCL-Translational-MRI/Pre-Recon-DWI-Denoise-Pipeline/releases/tag/v1.1):
+
+https://github.com/KCL-Translational-MRI/Pre-Recon-DWI-Denoise-Pipeline/releases/download/v1.1/Phantom.dat
+
+Spherical phantom scanned on a Siemens MAGNETOM Free.Max (0.55 T, syngo MR XA60) with the product
+2D single-shot EPI diffusion sequence (`ep2d_diff`): 15 receive channels (Contour M and spine
+coils), 30 slices of 4 mm, FOV 380 × 319 mm, matrix 150 × 126, GRAPPA R = 2 (28 reference
+lines), 6/8 partial Fourier, TR/TE = 7400/126 ms, 8 b-values (0, 100, 250, 500, 750, 1000,
+1500, 2000 s/mm²) along a single diagonal direction, 1 average (8 volumes).
+
+To run it, set `INPUT_FILES` in `run_raw2raw.py` to the downloaded file and follow the steps under Usage. We recommend a window size of 3x3 or 5x5 for speed.
+
 ## Usage
 
 1. Put the three files in one folder.
